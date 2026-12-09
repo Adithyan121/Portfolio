@@ -42,12 +42,35 @@ const Navbar = () => {
 
   return (
     <nav className={`navbar ${scrolling ? "scrolling" : ""}`}>
-      <div className="right">
+      
+<div className="right">
   <Link to="/" className="adi-logo">
-    <span className="santa-hat">🧣</span>
-    <span>ADI</span>
+    <span className="adi-hat" aria-hidden="true">
+      <svg viewBox="0 0 100 75" xmlns="http://www.w3.org/2000/svg">
+        {/* Red Santa hat */}
+        <path
+          d="M8 53 C17 23 39 2 65 5 C79 8 88 25 91 52 Z"
+          fill="#e53935"
+        />
+
+        {/* White fluffy brim */}
+        <path
+          d="M7 51 C25 46 62 47 92 52
+             C99 55 96 66 87 65
+             C59 59 28 60 10 64
+             C2 64 1 55 7 51 Z"
+          fill="#fff"
+        />
+
+        {/* Pom-pom */}
+        <circle cx="91" cy="54" r="9" fill="#fff"/>
+      </svg>
+    </span>
+
+    <span className="adi-text">adi</span>
   </Link>
 </div>
+
 
       {/* Hamburger Icon (Mobile) */}
       <div className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>
