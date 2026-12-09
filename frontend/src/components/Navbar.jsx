@@ -43,8 +43,11 @@ const Navbar = () => {
   return (
     <nav className={`navbar ${scrolling ? "scrolling" : ""}`}>
       <div className="right">
-        <Link to="/">ADI</Link>
-      </div>
+  <Link to="/" className="adi-logo">
+    ADI
+    <span className="christmas-hat">🧣</span>
+  </Link>
+</div>
 
       {/* Hamburger Icon (Mobile) */}
       <div className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>
