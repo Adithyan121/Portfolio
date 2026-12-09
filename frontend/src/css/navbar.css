@@ -196,3 +196,19 @@
     transform: scale(0.98);
   }
 }
+/*santa cap*/
+.adi-logo {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.santa-hat {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-12deg);
+  font-size: 25px;
+  pointer-events: none;
+  z-index: 2;
+}
