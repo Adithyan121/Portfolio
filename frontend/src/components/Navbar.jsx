@@ -44,8 +44,8 @@ const Navbar = () => {
     <nav className={`navbar ${scrolling ? "scrolling" : ""}`}>
       <div className="right">
   <Link to="/" className="adi-logo">
-    ADI
-    <span className="christmas-hat">🧣</span>
+    <span className="santa-hat">🧣</span>
+    <span>ADI</span>
   </Link>
 </div>
 
