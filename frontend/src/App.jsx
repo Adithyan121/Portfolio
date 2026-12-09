@@ -12,6 +12,7 @@ import Home from "./pages/Home";
 import ProtectedRoute from "./components/ProtectedRoute";
 import FAQ from "./pages/FAQ";
 import ServiceAd from "./components/ServiceAd";
+import Snowfall from "./components/Snowfall";
 
 // Lazy load other pages
 const ProjectDetails = lazy(() => import("./pages/ProjectDetails"));
@@ -45,6 +46,7 @@ function App() {
   return (
     <BrowserRouter>
       <NotificationProvider>
+        <Snowfall />
         <Analytics />
         <SpeedInsights />
         <TrackPageViews />
