@@ -1,37 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
 
 :root {
-    /* Oceanic Tech Palette */
-    --bg-color: #f0f9ff;
-    /* Light Sky Blue */
+    --bg-color: #0f3752;
     --bg-secondary: #ffffff;
     --text-primary: #0f172a;
-    /* Slate 900 */
-    --text-secondary: #334155;
-    /* Slate 700 */
-
-    /* Vibrant Accents */
+    --text-secondary: #040000;
     --accent-color: #06b6d4;
-    /* Cyan 500 */
     --accent-hover: #0891b2;
-    /* Cyan 600 */
-    --accent-gradient: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
-    /* Cyan to Blue */
-
-    /* Glass / UI */
-    --glass-bg: rgba(255, 255, 255, 0.8);
-    --glass-border: rgba(6, 182, 212, 0.15);
-    --glass-shadow: 0 8px 32px 0 rgba(6, 182, 212, 0.08);
-
-    --transition-fast: 0.2s ease;
-    --transition-smooth: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-
+    --accent-gradient: linear-gradient(135deg, #081112 0%, #3b82f6 100%);
+    --glass-bg: rgba(255, 255, 255, .8);
+    --glass-border: rgba(6, 182, 212, .15);
+    --glass-shadow: 0 8px 32px 0 rgba(6, 182, 212, .08);
+    --transition-fast: .2s ease;
+    --transition-smooth: .3s cubic-bezier(.4, 0, .2, 1);
     --container-padding: 0 8%;
 }
 
 
-
-I want to comment this
 
 @media (max-width: 768px) {
     :root {
