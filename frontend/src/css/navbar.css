@@ -197,33 +197,27 @@
   }
 }
 /*santa cap*/
-
 .adi-logo {
   position: relative;
   display: inline-block;
   text-decoration: none;
-  line-height: 1;
 }
 
-.adi-text {
-  display: inline-block;
-  position: relative;
-  z-index: 1;
-}
-
-.adi-hat {
+.adi-christmas-hat {
   position: absolute;
   width: 65px;
-  height: 49px;
+  height: auto;
   top: -34px;
   left: 10px;
-  z-index: 2;
-  transform: rotate(-17deg);
+  z-index: 5;
+  transform: rotate(-15deg);
   pointer-events: none;
 }
 
-.adi-hat svg {
-  width: 100%;
+.adi-logo span {
+  position: relative;
+  z-index: 1;
+}
   height: 100%;
   display: block;
 }
