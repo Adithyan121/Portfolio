@@ -205,14 +205,15 @@
 
 .adi-christmas-hat {
   position: absolute;
-  width: 65px;
+  width: 80px;
   height: auto;
-  top: -34px;
-  left: 10px;
+  top: -15px;
+  left: 3px;
   z-index: 5;
   transform: rotate(-15deg);
   pointer-events: none;
 }
+
 
 .adi-logo span {
   position: relative;
